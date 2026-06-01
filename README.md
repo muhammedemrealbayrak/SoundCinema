@@ -30,7 +30,7 @@ Architectural Patterns: Dependency Injection, Background Services, Data Seeding
 📌 Installation (For Developers)
 To run this project locally on your machine, follow these steps:
 
-Clone the repository: git clone https://github.com/yourusername/SoundCinema.git
+Clone the repository: git clone [https://github.com/yourusername/SoundCinema.git](https://github.com/muhammedemrealbayrak/SoundCinema)
 
 Restore the required NuGet packages: dotnet restore
 
